@@ -1,0 +1,31 @@
+## **[Research Plan]**
+
+**Topic:** Diffusion Models vs. Flow Matching for Face-to-Comics Style Transfer
+
+### **1. Research Objective & Engineering Context**
+
+- **Surrogate Modeling:** Applying Generative AI as a surrogate model for engineering simulation and design optimization.
+- **Core Question:** Evaluating the trade-off between **Accuracy (Quality)** and **Efficiency (Inference Speed)** to select the optimal model for engineering tasks.
+- **Target Task:** Empirical analysis via 'Face-to-Comics' style transfer.
+
+### **2. Comparative Framework**
+
+- **Diffusion Model:** High-quality results through a multi-step stochastic process (but slower inference).
+- **Flow Matching:** High-speed inference via deterministic straight paths (ODE-based).
+
+### **3. Implementation & Evaluation Metrics**
+
+- **Dataset:** face2comics
+- **Technical Strategy:** Utilizing **CLIP Encoder** (identity preservation) and **LPIPS Loss** (perceptual quality).
+- **Performance Metrics:**
+    - **FID (Fréchet Inception Distance):** Image distribution quality.
+        - Inception score → assess the image quality
+    - **LPIPS:** Visual/Perceptual similarity.
+    - **NFE (Number of Function Evaluations) & Latency:** Computational efficiency. **(optional)**
+
+### **4. 8-Week Roadmap (Apr - May)**
+
+- **Phase 1 (April): Diffusion Modeling**
+    - model implementation, and hyperparameter tuning.
+- **Phase 2 (May): Flow Matching & Comparative Analysis**
+    - Implementation of Flow Matching, quantitative/qualitative comparison, and final report.

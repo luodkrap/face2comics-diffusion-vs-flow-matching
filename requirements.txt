@@ -1,0 +1,18 @@
+# Evaluation package (pinned — see code/eval/README.md for rationale)
+torch>=2.0
+torchvision>=0.15
+clean-fid==0.1.35        # NOT pytorch_fid — anti-alias resize fix (Parmar et al., CVPR 2022)
+torchmetrics[image]>=1.3 # Inception Score (Salimans et al., 2016 split estimator)
+lpips>=0.1.4             # Zhang et al., CVPR 2018 (net='alex')
+Pillow
+numpy
+
+# Inference / sweep notebooks (versions follow the Colab runtime at run time)
+diffusers
+transformers
+accelerate
+safetensors
+
+# Figures and result tables
+matplotlib
+pandas

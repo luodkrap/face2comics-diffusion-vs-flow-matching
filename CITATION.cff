@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Comparative Analysis of Diffusion and Flow Matching Models for Face-to-Comic Translation"
+abstract: >-
+  A controlled, inference-only comparison of the accuracy-efficiency trade-off
+  between a score-based diffusion model (Stable Diffusion 1.5) and a
+  velocity-based flow matching model (Rectified Flow InstaFlow-0.9B) on the
+  paired face-to-comics image translation task. With the dataset, evaluation
+  code, and hardware fixed identically, the classifier-free guidance (CFG) scale
+  is treated as the sole controlled axis. The score-based model exhibits a
+  U-shaped FID curve minimized at 119.81 (w = 5), whereas the velocity-based
+  model remains on a flat plateau of 407-426 across the CFG range but attains
+  roughly 11x faster inference at a single-step (NFE = 2) operating point, so the
+  two families occupy opposite extremes of the quality-speed Pareto frontier.
+type: software
+authors:
+  - family-names: "Park"
+    given-names: "Doul"
+    email: "doulzang@gmail.com"
+    affiliation: "Department of Mechanical Engineering, Yonsei University"
+version: "1.0.0"
+date-released: "2026-06-12"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - diffusion-models
+  - flow-matching
+  - rectified-flow
+  - classifier-free-guidance
+  - image-to-image-translation
+  - face2comics
+  - generative-models
+repository-code: "https://github.com/luodkrap/face2comics-diffusion-vs-flow-matching"
+references:
+  - type: data
+    title: "face2comics: Paired Face-to-Comics Image Dataset, Version 1.0.0"
+    authors:
+      - name: "Sxela"
+    year: 2021
+    url: "https://github.com/Sxela/face2comics"
+    license: MIT
+    notes: "10,000 paired 512x512 RGB images."

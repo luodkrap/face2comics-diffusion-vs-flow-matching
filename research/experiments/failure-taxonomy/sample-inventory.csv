@@ -1,0 +1,51 @@
+row_id,model,cfg,seed,sample_idx,source_grid,primary_label,secondary_label,severity,notes
+1,sd15,1,42,0,02-code/notebooks/04-sweep/outputs/sd15-cfg1-seed42-grid.png,acceptable,,,저채도 스타일이지만 인물 식별 가능 및 만화 인상 유지
+2,sd15,1,42,1,02-code/notebooks/04-sweep/outputs/sd15-cfg1-seed42-grid.png,acceptable,,,약한 잉크선이나 전체 인상은 만화로 판독 가능
+3,sd15,1,42,2,02-code/notebooks/04-sweep/outputs/sd15-cfg1-seed42-grid.png,acceptable,,,수염 남성 정체성 유지 양호
+4,sd15,1,42,3,02-code/notebooks/04-sweep/outputs/sd15-cfg1-seed42-grid.png,identity_drift,color_desat,moderate,입력 여성이 다른 인물로 표류 + 전체적 어두운 톤
+5,sd15,1,42,4,02-code/notebooks/04-sweep/outputs/sd15-cfg1-seed42-grid.png,color_desat,,mild,어두운 청록 톤으로 압축 채색
+6,sd15,3,42,0,02-code/notebooks/04-sweep/outputs/sd15-cfg3-seed42-grid.png,acceptable,,,평면 색채와 잉크선 모두 양호
+7,sd15,3,42,1,02-code/notebooks/04-sweep/outputs/sd15-cfg3-seed42-grid.png,acceptable,,,
+8,sd15,3,42,2,02-code/notebooks/04-sweep/outputs/sd15-cfg3-seed42-grid.png,acceptable,,,
+9,sd15,3,42,3,02-code/notebooks/04-sweep/outputs/sd15-cfg3-seed42-grid.png,identity_drift,,moderate,입력 여성이 대머리 남성형 캐릭터로 일관 표류
+10,sd15,3,42,4,02-code/notebooks/04-sweep/outputs/sd15-cfg3-seed42-grid.png,acceptable,,,
+11,sd15,5,42,0,02-code/notebooks/04-sweep/outputs/sd15-cfg5-seed42-grid.png,acceptable,,,U-곡선 FID 최저 구간 시각 일치
+12,sd15,5,42,1,02-code/notebooks/04-sweep/outputs/sd15-cfg5-seed42-grid.png,acceptable,,,
+13,sd15,5,42,2,02-code/notebooks/04-sweep/outputs/sd15-cfg5-seed42-grid.png,acceptable,,,
+14,sd15,5,42,3,02-code/notebooks/04-sweep/outputs/sd15-cfg5-seed42-grid.png,identity_drift,,mild,idx=3 표류 지속하나 최저 CFG 대비 완화
+15,sd15,5,42,4,02-code/notebooks/04-sweep/outputs/sd15-cfg5-seed42-grid.png,acceptable,,,
+16,sd15,7.5,42,0,02-code/notebooks/04-sweep/outputs/sd15-cfg7p5-seed42-grid.png,acceptable,,,
+17,sd15,7.5,42,1,02-code/notebooks/04-sweep/outputs/sd15-cfg7p5-seed42-grid.png,acceptable,,,
+18,sd15,7.5,42,2,02-code/notebooks/04-sweep/outputs/sd15-cfg7p5-seed42-grid.png,acceptable,,,
+19,sd15,7.5,42,3,02-code/notebooks/04-sweep/outputs/sd15-cfg7p5-seed42-grid.png,identity_drift,,moderate,idx=3 표류 재확인 — 입력 의존적 systematic failure 가능성
+20,sd15,7.5,42,4,02-code/notebooks/04-sweep/outputs/sd15-cfg7p5-seed42-grid.png,acceptable,,,
+21,sd15,12,42,0,02-code/notebooks/04-sweep/outputs/sd15-cfg12-seed42-grid.png,structural_artifact,,moderate,과도한 채도와 윤곽 강조 - 고-CFG 과포화 효과
+22,sd15,12,42,1,02-code/notebooks/04-sweep/outputs/sd15-cfg12-seed42-grid.png,structural_artifact,,mild,눈·코 비례 과장
+23,sd15,12,42,2,02-code/notebooks/04-sweep/outputs/sd15-cfg12-seed42-grid.png,structural_artifact,,moderate,거친 잉크 응집 + 채도 펌프
+24,sd15,12,42,3,02-code/notebooks/04-sweep/outputs/sd15-cfg12-seed42-grid.png,identity_drift,structural_artifact,severe,idx=3 표류 + 과포화 - 최악 케이스
+25,sd15,12,42,4,02-code/notebooks/04-sweep/outputs/sd15-cfg12-seed42-grid.png,structural_artifact,,mild,경미한 과포화
+26,rf,1,42,0,02-code/notebooks/04-sweep/outputs/rf-cfg1-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈 패턴 - 얼굴 특징 완전 소실 (mode collapse 일치)
+27,rf,1,42,1,02-code/notebooks/04-sweep/outputs/rf-cfg1-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈 - 정체성 0
+28,rf,1,42,2,02-code/notebooks/04-sweep/outputs/rf-cfg1-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈 - 정체성 0
+29,rf,1,42,3,02-code/notebooks/04-sweep/outputs/rf-cfg1-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈 - 정체성 0
+30,rf,1,42,4,02-code/notebooks/04-sweep/outputs/rf-cfg1-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈 - 정체성 0
+31,rf,3,42,0,02-code/notebooks/04-sweep/outputs/rf-cfg3-seed42-grid.png,structural_artifact,identity_drift,severe,CFG 증가 무관 노이즈 - InstaFlow zero-shot 한계
+32,rf,3,42,1,02-code/notebooks/04-sweep/outputs/rf-cfg3-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+33,rf,3,42,2,02-code/notebooks/04-sweep/outputs/rf-cfg3-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+34,rf,3,42,3,02-code/notebooks/04-sweep/outputs/rf-cfg3-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+35,rf,3,42,4,02-code/notebooks/04-sweep/outputs/rf-cfg3-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+36,rf,5,42,0,02-code/notebooks/04-sweep/outputs/rf-cfg5-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈 - FID 407+ 수치 일치
+37,rf,5,42,1,02-code/notebooks/04-sweep/outputs/rf-cfg5-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+38,rf,5,42,2,02-code/notebooks/04-sweep/outputs/rf-cfg5-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+39,rf,5,42,3,02-code/notebooks/04-sweep/outputs/rf-cfg5-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+40,rf,5,42,4,02-code/notebooks/04-sweep/outputs/rf-cfg5-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+41,rf,7.5,42,0,02-code/notebooks/04-sweep/outputs/rf-cfg7p5-seed42-grid.png,structural_artifact,identity_drift,severe,velocity-CFG 안내 무관 평탄 고원 시각 확인
+42,rf,7.5,42,1,02-code/notebooks/04-sweep/outputs/rf-cfg7p5-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+43,rf,7.5,42,2,02-code/notebooks/04-sweep/outputs/rf-cfg7p5-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+44,rf,7.5,42,3,02-code/notebooks/04-sweep/outputs/rf-cfg7p5-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+45,rf,7.5,42,4,02-code/notebooks/04-sweep/outputs/rf-cfg7p5-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+46,rf,12,42,0,02-code/notebooks/04-sweep/outputs/rf-cfg12-seed42-grid.png,structural_artifact,identity_drift,severe,최고 CFG 에서도 동일 노이즈 - mode collapse 확정
+47,rf,12,42,1,02-code/notebooks/04-sweep/outputs/rf-cfg12-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+48,rf,12,42,2,02-code/notebooks/04-sweep/outputs/rf-cfg12-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+49,rf,12,42,3,02-code/notebooks/04-sweep/outputs/rf-cfg12-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈
+50,rf,12,42,4,02-code/notebooks/04-sweep/outputs/rf-cfg12-seed42-grid.png,structural_artifact,identity_drift,severe,순수 채색 노이즈

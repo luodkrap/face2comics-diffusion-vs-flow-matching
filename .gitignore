@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+**/huggingface_token*
+**/*api_key*
+
+# Model checkpoints / large binaries — fetched from Hugging Face at run time
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+
+# Datasets — download from the original face2comics release
+data/
+
+# Experiment tracking scratch
+wandb/
+mlruns/
+runs/
