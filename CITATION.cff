@@ -32,6 +32,7 @@ keywords:
   - face2comics
   - generative-models
 repository-code: "https://github.com/luodkrap/face2comics-diffusion-vs-flow-matching"
+doi: "10.5281/zenodo.20631855"
 references:
   - type: data
     title: "face2comics: Paired Face-to-Comics Image Dataset, Version 1.0.0"

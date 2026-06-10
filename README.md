@@ -3,6 +3,8 @@
 **Comparative Analysis of Diffusion and Flow Matching Models for Face-to-Comic Translation**
 확산 모델과 플로우 매칭을 이용한 얼굴-만화 변환 성능 비교 연구
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20631855.svg)](https://doi.org/10.5281/zenodo.20631855)
+
 A controlled, inference-only study of the **accuracy–efficiency trade-off** between a
 score-based diffusion model and a velocity-based flow matching model on the paired
 face-to-comics image translation task.
@@ -102,9 +104,9 @@ If you use this work, please cite it via [CITATION.cff](CITATION.cff), or:
 
 > D. Park, "Comparative Analysis of Diffusion and Flow Matching Models for
 > Face-to-Comic Translation," Undergraduate research paper, Dept. of Mechanical
-> Engineering, Yonsei University, 2026.
+> Engineering, Yonsei University, 2026. doi: 10.5281/zenodo.20631855.
 
-Archived on Zenodo: `[Zenodo DOI: TBD]`.
+Archived on Zenodo: <https://doi.org/10.5281/zenodo.20631855>
 
 ## License
 
