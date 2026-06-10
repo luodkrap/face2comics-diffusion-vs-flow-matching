@@ -1,0 +1,26 @@
+{
+  "upload_type": "publication",
+  "publication_type": "article",
+  "title": "Comparative Analysis of Diffusion and Flow Matching Models for Face-to-Comic Translation",
+  "description": "A controlled, inference-only comparison of the accuracy-efficiency trade-off between a score-based diffusion model (Stable Diffusion 1.5) and a velocity-based flow matching model (Rectified Flow InstaFlow-0.9B) on the paired face-to-comics image translation task. With the dataset, evaluation code, and hardware fixed identically, the classifier-free guidance (CFG) scale is treated as the sole controlled axis (FID, IS, LPIPS, NFE, latency). Undergraduate research paper, Department of Mechanical Engineering, Yonsei University, 2026. The repository includes the final paper (Korean body with an English abstract; PDF and sources), the evaluation code, notebooks, figures, theory notes, and the final presentation. Code is licensed under MIT; the paper, figures, and documentation are under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Park, Doul",
+      "affiliation": "Department of Mechanical Engineering, Yonsei University"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "language": "kor",
+  "keywords": [
+    "diffusion-models",
+    "flow-matching",
+    "rectified-flow",
+    "classifier-free-guidance",
+    "image-to-image-translation",
+    "face2comics",
+    "stable-diffusion",
+    "generative-models",
+    "computer-vision"
+  ]
+}

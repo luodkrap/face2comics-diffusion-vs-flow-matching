@@ -20,9 +20,9 @@ authors:
     affiliation: "Department of Mechanical Engineering, Yonsei University"
 version: "1.0.0"
 date-released: "2026-06-12"
-license:
-  - MIT
-  - CC-BY-4.0
+# Code is MIT; the paper, figures, and docs are CC BY 4.0 (see README and LICENSE-CONTENT).
+# Single SPDX value here for tooling compatibility (Zenodo, GitHub).
+license: MIT
 keywords:
   - diffusion-models
   - flow-matching
